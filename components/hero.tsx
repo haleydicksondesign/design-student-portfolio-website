@@ -15,7 +15,7 @@ export function Hero() {
       </h1>
       <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground">
         {"I'm "}
-        {profile.name}, a {profile.role.toLowerCase()} at {profile.school.split(', ')[1]}.{' '}
+        {profile.name}, {/^[aeiou]/i.test(profile.role) ? 'an' : 'a'} {profile.role.toLowerCase()} at {profile.school.split(', ')[1]}.{' '}
         {profile.graduation}.
       </p>
       <div className="mt-10 flex flex-wrap items-center gap-3">
