@@ -8,6 +8,8 @@
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-instrument-serif), ui-serif, Georgia, serif;
   --color-ring: var(--ring);
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
   --color-input: var(--input);
   --color-border: var(--border);
   --color-destructive: var(--destructive);
@@ -51,6 +53,8 @@
   --border: oklch(0.88 0.01 80);
   --input: oklch(0.88 0.01 80);
   --ring: oklch(0.55 0.012 70);
+  --brand: oklch(0.47 0.075 55);
+  --brand-foreground: oklch(0.975 0.006 85);
   --radius: 0.375rem;
 }
 

@@ -10,8 +10,8 @@ export function Hero() {
         {profile.availability}
       </p>
       <h1 className="mt-8 max-w-4xl text-balance font-serif text-5xl leading-[1.05] tracking-tight md:text-7xl">
-        Designing clear, considered brands, pages{' '}
-        <span className="italic text-muted-foreground">&amp; products.</span>
+        Shaping warm, livable interiors{' '}
+        <span className="italic text-brand">&amp; the spaces between.</span>
       </h1>
       <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground">
         {"I'm "}
@@ -21,7 +21,7 @@ export function Hero() {
       <div className="mt-10 flex flex-wrap items-center gap-3">
         <Link
           href="#work"
-          className="inline-flex items-center gap-2 rounded-md bg-primary px-5 py-3 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
+          className="inline-flex items-center gap-2 rounded-md bg-brand px-5 py-3 text-sm font-medium text-brand-foreground transition-opacity hover:opacity-90"
         >
           View selected work
           <ArrowDown className="size-4" aria-hidden="true" />

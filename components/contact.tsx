@@ -8,7 +8,7 @@ export function Contact() {
         <p className="text-sm text-muted-foreground">Contact</p>
         <h2 className="mt-2 max-w-3xl text-balance font-serif text-4xl leading-tight tracking-tight md:text-6xl">
           Hiring a design intern or junior designer?{' '}
-          <span className="italic text-muted-foreground">{"Let's talk."}</span>
+          <span className="italic text-brand">{"Let's talk."}</span>
         </h2>
         <a
           href={`mailto:${profile.email}`}

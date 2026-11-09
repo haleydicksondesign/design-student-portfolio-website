@@ -30,18 +30,18 @@ export function About() {
 
           <dl className="mt-10 grid gap-8 sm:grid-cols-2">
             <div>
-              <dt className="text-xs uppercase tracking-widest text-muted-foreground">Education</dt>
+              <dt className="text-xs uppercase tracking-widest text-brand">Education</dt>
               <dd className="mt-2 text-sm">
                 {profile.school}
                 <span className="block text-muted-foreground">{profile.graduation}</span>
               </dd>
             </div>
             <div>
-              <dt className="text-xs uppercase tracking-widest text-muted-foreground">Location</dt>
+              <dt className="text-xs uppercase tracking-widest text-brand">Location</dt>
               <dd className="mt-2 text-sm">{profile.location}</dd>
             </div>
             <div>
-              <dt className="text-xs uppercase tracking-widest text-muted-foreground">Skills</dt>
+              <dt className="text-xs uppercase tracking-widest text-brand">Skills</dt>
               <dd className="mt-2 flex flex-wrap gap-2">
                 {profile.skills.map((skill) => (
                   <span key={skill} className="rounded-full bg-secondary px-3 py-1 text-xs">
@@ -51,13 +51,13 @@ export function About() {
               </dd>
             </div>
             <div>
-              <dt className="text-xs uppercase tracking-widest text-muted-foreground">Tools</dt>
+              <dt className="text-xs uppercase tracking-widest text-brand">Tools</dt>
               <dd className="mt-2 text-sm leading-relaxed">{profile.tools.join(', ')}</dd>
             </div>
           </dl>
 
           <div className="mt-10">
-            <h3 className="text-xs uppercase tracking-widest text-muted-foreground">Experience</h3>
+            <h3 className="text-xs uppercase tracking-widest text-brand">Experience</h3>
             <ul className="mt-4 divide-y divide-border border-y border-border">
               {profile.experience.map((item) => (
                 <li

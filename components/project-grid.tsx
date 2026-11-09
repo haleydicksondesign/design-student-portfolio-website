@@ -28,7 +28,7 @@ export function ProjectGrid({ projects }: { projects: Project[] }) {
                 className={cn(
                   'rounded-full border px-4 py-1.5 text-sm transition-colors',
                   active === category
-                    ? 'border-primary bg-primary text-primary-foreground'
+                    ? 'border-brand bg-brand text-brand-foreground'
                     : 'border-border text-muted-foreground hover:text-foreground',
                 )}
               >
