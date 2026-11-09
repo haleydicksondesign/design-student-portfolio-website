@@ -1,0 +1,120 @@
+import type { Metadata } from 'next'
+import Image from 'next/image'
+import Link from 'next/link'
+import { notFound } from 'next/navigation'
+import { ArrowLeft, ArrowRight } from 'lucide-react'
+import { SiteHeader } from '@/components/site-header'
+import { SiteFooter } from '@/components/site-footer'
+import { getProject, projects } from '@/lib/projects'
+
+export function generateStaticParams() {
+  return projects.map((project) => ({ slug: project.slug }))
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>
+}): Promise<Metadata> {
+  const { slug } = await params
+  const project = getProject(slug)
+  if (!project) return {}
+  return { title: project.title, description: project.summary }
+}
+
+export default async function ProjectPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params
+  const project = getProject(slug)
+  if (!project) notFound()
+
+  const index = projects.findIndex((p) => p.slug === slug)
+  const next = projects[(index + 1) % projects.length]
+
+  const details = [
+    { label: 'Category', value: project.category },
+    { label: 'Role', value: project.role },
+    { label: 'Timeline', value: `${project.duration}, ${project.year}` },
+    { label: 'Tools', value: project.tools.join(', ') },
+  ]
+
+  return (
+    <>
+      <SiteHeader />
+      <main>
+        <article className="mx-auto max-w-6xl px-6 pb-20 pt-12 md:pt-16">
+          <Link
+            href="/#work"
+            className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+          >
+            <ArrowLeft className="size-4" aria-hidden="true" />
+            All projects
+          </Link>
+
+          <header className="mt-8">
+            <h1 className="font-serif text-5xl tracking-tight md:text-7xl">{project.title}</h1>
+            <p className="mt-4 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground">
+              {project.summary}
+            </p>
+          </header>
+
+          <dl className="mt-10 grid grid-cols-2 gap-6 border-y border-border py-6 md:grid-cols-4">
+            {details.map((detail) => (
+              <div key={detail.label}>
+                <dt className="text-xs uppercase tracking-widest text-muted-foreground">
+                  {detail.label}
+                </dt>
+                <dd className="mt-2 text-sm">{detail.value}</dd>
+              </div>
+            ))}
+          </dl>
+
+          <div className="relative mt-10 aspect-[16/10] overflow-hidden rounded-md bg-muted">
+            <Image
+              src={project.cover}
+              alt={project.coverAlt}
+              fill
+              priority
+              sizes="(min-width: 1152px) 1104px, 100vw"
+              className="object-cover"
+            />
+          </div>
+
+          <div className="mx-auto mt-16 max-w-2xl space-y-12">
+            {project.sections.map((section) => (
+              <section key={section.heading}>
+                <h2 className="font-serif text-3xl tracking-tight">{section.heading}</h2>
+                <p className="mt-4 text-pretty leading-relaxed text-muted-foreground">
+                  {section.body}
+                </p>
+              </section>
+            ))}
+            {project.outcome && (
+              <p className="border-l-2 border-foreground pl-5 font-serif text-2xl leading-snug">
+                {project.outcome}
+              </p>
+            )}
+          </div>
+        </article>
+
+        {next && next.slug !== project.slug && (
+          <Link
+            href={`/projects/${next.slug}`}
+            className="group block border-t border-border transition-colors hover:bg-card"
+          >
+            <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-12">
+              <div>
+                <p className="text-sm text-muted-foreground">Next project</p>
+                <p className="mt-1 font-serif text-3xl tracking-tight md:text-4xl">{next.title}</p>
+              </div>
+              <ArrowRight
+                className="size-6 transition-transform group-hover:translate-x-1"
+                aria-hidden="true"
+              />
+            </div>
+          </Link>
+        )}
+      </main>
+      <SiteFooter />
+    </>
+  )
+}
