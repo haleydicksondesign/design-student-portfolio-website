@@ -29,9 +29,9 @@ export const projects: Project[] = [
     tools: ['Revit', 'Canva'],
     summary:
       'A cozy two-bedroom, one-bath coastal retreat minutes from Jockey’s Ridge in Nags Head, North Carolina, designed to sleep up to six guests.',
-    cover: '/projects/sandstone-shores-living.png',
+    cover: '/projects/sandstone-shores-cover.png',
     coverAlt:
-      'Living room material board with a blue chenille sectional, fluted oak coffee table, blue rug, and beige rope drum chandelier',
+      'Floor plan showing two bedrooms, one bathroom, kitchen with island, round dining table, living room with fireplace, and covered patio',
     sections: [
       {
         heading: 'The brief',
@@ -55,11 +55,11 @@ export const projects: Project[] = [
         height: 1760,
       },
       {
-        src: '/projects/sandstone-shores-plan.png',
-        alt: 'Floor plan showing two bedrooms, one bathroom, kitchen with island, round dining table, living room with fireplace, and covered patio',
-        caption: 'Floor plan, drafted in Revit at 1/4" = 1\'',
-        width: 1417,
-        height: 1168,
+        src: '/projects/sandstone-shores-living.png',
+        alt: 'Living room material board with a blue chenille sectional, fluted oak coffee table, blue rug, and beige rope drum chandelier',
+        caption: 'Living room materials and finishes',
+        width: 1723,
+        height: 968,
       },
       {
         src: '/projects/sandstone-shores-kitchen.png',
