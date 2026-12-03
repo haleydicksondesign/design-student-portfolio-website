@@ -71,12 +71,12 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             ))}
           </dl>
 
-          <div className="relative mt-10 aspect-[16/10] overflow-hidden rounded-md bg-muted">
+          <div className="relative mx-auto mt-10 aspect-video max-w-4xl overflow-hidden rounded-md border border-border bg-muted">
             <ProjectCover
               project={project}
               priority
-              sizes="(min-width: 1152px) 1104px, 100vw"
-              className="object-cover"
+              sizes="(min-width: 896px) 896px, 100vw"
+              className="object-contain"
             />
           </div>
 
@@ -97,23 +97,33 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           </div>
 
           {project.gallery && (
-            <div className="mt-20 flex flex-col gap-14">
-              {project.gallery.map((image) => (
-                <figure key={image.src} className="flex flex-col gap-3">
-                  <div className="overflow-hidden rounded-md border border-border bg-muted">
-                    <Image
-                      src={image.src}
-                      alt={image.alt}
-                      width={image.width}
-                      height={image.height}
-                      sizes="(min-width: 1152px) 1104px, 100vw"
-                      className="h-auto w-full"
-                    />
-                  </div>
-                  <figcaption className="text-sm text-muted-foreground">{image.caption}</figcaption>
-                </figure>
-              ))}
-            </div>
+            <section className="mx-auto mt-20 max-w-5xl">
+              <h2 className="font-serif text-3xl tracking-tight">Drawings &amp; renderings</h2>
+              <div className="mt-8 grid gap-x-8 gap-y-10 sm:grid-cols-2">
+                {project.gallery.map((image) => (
+                  <figure key={image.src} className="flex flex-col gap-3">
+                    <a
+                      href={image.src}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group relative block aspect-[4/3] overflow-hidden rounded-md border border-border bg-muted"
+                    >
+                      <Image
+                        src={image.src}
+                        alt={image.alt}
+                        fill
+                        sizes="(min-width: 1024px) 490px, (min-width: 640px) 50vw, 100vw"
+                        className="object-contain p-3 transition-transform duration-300 group-hover:scale-[1.02]"
+                      />
+                      <span className="sr-only">Open full-size image</span>
+                    </a>
+                    <figcaption className="text-pretty text-sm leading-relaxed text-muted-foreground">
+                      {image.caption}
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+            </section>
           )}
 
           {(project.materials || project.boardPdf) && (
