@@ -142,6 +142,92 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: 'vet-clinic',
+    title: 'Tranquil Tails Veterinary Center',
+    category: 'Commercial Interiors',
+    year: '2026',
+    role: 'Interior designer',
+    duration: 'Spring semester',
+    tools: ['Revit', 'Enscape'],
+    summary:
+      'A veterinary clinic inspired by the calm, restorative feel of a wellness spa, reimagined as a tranquil retreat focused on comfort, healing, and emotional ease for pets and their owners.',
+    cover: '/projects/vet-clinic-reception.jpg',
+    coverAlt:
+      'Rendering of a bright double-height reception area with a curved oak and marble desk, a white curved sofa, a living green wall, ring chandeliers, and floor-to-ceiling windows',
+    sections: [
+      {
+        heading: 'The brief',
+        body: 'Traditional veterinary environments can feel clinical and stressful. The goal was to design a full clinic, from reception and exam rooms to surgery, wards, and staff spaces, that feels calm and non-intimidating for both pets and their owners.',
+      },
+      {
+        heading: 'Design approach',
+        body: 'Drawing from spa design principles, I used a muted, nature-based palette of soft sage, warm beige, and sky blue, with light wood, stone-inspired tile, and textured wall panels that stay durable and easy to sanitize. Layered lighting pairs soft ambient light with concealed indirect lighting to reduce glare. The plan was drafted in Revit and rendered in Enscape.',
+      },
+      {
+        heading: 'Result',
+        body: 'A clinic organized around stress reduction: clear circulation that separates patient and staff zones, acoustic treatments to minimize noise, residential-style seating in the waiting area, uncluttered exam rooms, and a staff mezzanine that overlooks reception.',
+      },
+    ],
+    gallery: [
+      {
+        src: '/projects/vet-clinic-plan.jpg',
+        alt: 'Color-coded main floor plan with surgery, radiology, dog and cat wards, isolation, treatment, lab and pharmacy, three exam rooms, restroom, and a curved reception and waiting area',
+        caption: 'Main floor plan, color-coded by patient, staff, and storage zones',
+        width: 1211,
+        height: 2170,
+      },
+      {
+        src: '/projects/vet-clinic-upper-plan.jpg',
+        alt: 'Upper floor plan with doctors and assistants offices, staff kitchen, staff lounge, staff bathroom, and a curved edge overlooking reception',
+        caption: 'Staff mezzanine overlooking reception',
+        width: 1200,
+        height: 1287,
+      },
+      {
+        src: '/projects/vet-clinic-lobby.jpg',
+        alt: 'Rendering looking toward the curved waiting sofa beneath tall windows, with wood slat columns and the reception desk beyond',
+        caption: 'Waiting area',
+        width: 1575,
+        height: 882,
+      },
+      {
+        src: '/projects/vet-clinic-mezzanine.jpg',
+        alt: 'Rendering from the mezzanine looking down over a curved glass railing toward reception, with a staff lounge and city views',
+        caption: 'View from the staff mezzanine',
+        width: 1489,
+        height: 1478,
+      },
+      {
+        src: '/projects/vet-clinic-board.jpg',
+        alt: 'Full Tranquil Tails presentation board with renderings, concept statement, material swatches, and furniture and lighting selections',
+        caption: 'Presentation board, 11 x 17',
+        width: 2550,
+        height: 1650,
+      },
+      {
+        src: '/projects/vet-clinic-plan-board.jpg',
+        alt: 'Full Tranquil Tails floor plan board with a rendering, zoning legend, main floor plan, and staff mezzanine plan',
+        caption: 'Floor plan board, 11 x 17',
+        width: 2550,
+        height: 1650,
+      },
+    ],
+    materials: [
+      {
+        room: 'Furniture',
+        items: [
+          'Steelcase Lounge System, Season by Viccarbe',
+          'Steelcase Campfire Personal Table, walnut finish',
+        ],
+      },
+      {
+        room: 'Lighting',
+        items: ['Ozarke Loraine Modern Chandelier', 'Lamps Plus Wide Modern Gold Mini Pendant'],
+      },
+    ],
+    boardPdf: '/projects/vet-clinic-board.pdf',
+  },
 ]
 
 export function getProject(slug: string) {
