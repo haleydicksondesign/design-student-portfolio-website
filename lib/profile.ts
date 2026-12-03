@@ -3,7 +3,7 @@ export const profile = {
   role: 'Interior Design Student',
   school: 'BFA Interior Design, Radford University',
   graduation: 'Expected May 2028',
-  location: 'Radford, VA — open to relocation',
+  location: 'Richmond, VA — open to relocation',
   availability: 'Available for Summer 2027 internships and entry-level roles starting 2028',
   tagline:
     'Interior design student focused on residential, hospitality, and workplace interiors. Looking for an internship and entry-level role at a firm that cares about thoughtful, human-centered spaces.',
