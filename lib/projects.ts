@@ -12,7 +12,7 @@ export type Project = {
   coverAlt?: string
   sections: { heading: string; body: string }[]
   outcome?: string
-  gallery?: { src: string; alt: string; caption: string; width: number; height: number }[]
+  gallery?: { src: string; alt: string; caption: string; width: number; height: number; wide?: boolean }[]
   boardPdf?: string
 }
 
@@ -48,18 +48,12 @@ export const projects: Project[] = [
     ],
     gallery: [
       {
-        src: '/projects/vet-clinic-plan.jpg',
-        alt: 'Color-coded main floor plan with surgery, radiology, dog and cat wards, isolation, treatment, lab and pharmacy, three exam rooms, restroom, and a curved reception and waiting area',
-        caption: 'Main floor plan, color-coded by patient, staff, and storage zones',
-        width: 1474,
-        height: 2280,
-      },
-      {
-        src: '/projects/vet-clinic-upper-plan.jpg',
-        alt: 'Upper floor plan with doctors and assistants offices, staff kitchen, staff lounge, staff bathroom, and a curved edge overlooking reception',
-        caption: 'Upper floor plan: staff offices, kitchen, and lounge',
-        width: 1200,
-        height: 1287,
+        src: '/projects/vet-clinic-floor-plans.jpg',
+        alt: 'Color-coded floor plans shown side by side at the same scale. The main floor has surgery, radiology, dog and cat wards, isolation, treatment, lab and pharmacy, three exam rooms, a restroom, and a curved reception and waiting area. The upper floor has doctors and assistants offices, a staff kitchen, lounge, and bathroom, with a curved edge overlooking reception.',
+        caption: 'Main and upper floor plans at the same scale, color-coded by patient, staff, and storage zones',
+        width: 2373,
+        height: 2073,
+        wide: true,
       },
       {
         src: '/projects/vet-clinic-lobby.jpg',
