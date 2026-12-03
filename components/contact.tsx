@@ -33,6 +33,8 @@ export function Contact() {
           <li>
             <a
               href={profile.resumeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-1 text-muted-foreground transition-colors hover:text-foreground"
             >
               Résumé (PDF)

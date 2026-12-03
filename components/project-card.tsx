@@ -1,17 +1,15 @@
-import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
 import type { Project } from '@/lib/projects'
+import { ProjectCover } from '@/components/project-cover'
 
 export function ProjectCard({ project, priority }: { project: Project; priority?: boolean }) {
   return (
     <Link href={`/projects/${project.slug}`} className="group block">
       <article>
         <div className="relative aspect-[4/3] overflow-hidden rounded-md bg-muted">
-          <Image
-            src={project.cover}
-            alt={project.coverAlt}
-            fill
+          <ProjectCover
+            project={project}
             priority={priority}
             sizes="(min-width: 768px) 50vw, 100vw"
             className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"

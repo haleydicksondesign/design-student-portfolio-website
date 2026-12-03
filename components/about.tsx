@@ -8,11 +8,11 @@ export function About() {
         <div className="md:col-span-5">
           <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-muted">
             <Image
-              src="/portrait.png"
-              alt={`Portrait of ${profile.name}`}
+              src="/haley-dickson.jpg"
+              alt={`Portrait of ${profile.name} smiling outdoors in a striped sweater`}
               fill
               sizes="(min-width: 768px) 40vw, 100vw"
-              className="object-cover"
+              className="object-cover object-[50%_35%]"
             />
           </div>
         </div>
@@ -61,7 +61,7 @@ export function About() {
             <ul className="mt-4 divide-y divide-border border-y border-border">
               {profile.experience.map((item) => (
                 <li
-                  key={item.title}
+                  key={`${item.title}-${item.period}`}
                   className="flex flex-col gap-1 py-4 text-sm sm:flex-row sm:items-center sm:justify-between"
                 >
                   <span>

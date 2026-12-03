@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation'
 import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
+import { ProjectCover } from '@/components/project-cover'
 import { getProject, projects } from '@/lib/projects'
 
 export function generateStaticParams() {
@@ -34,7 +35,9 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
     { label: 'Category', value: project.category },
     { label: 'Role', value: project.role },
     { label: 'Timeline', value: `${project.duration}, ${project.year}` },
-    { label: 'Tools', value: project.tools.join(', ') },
+    project.tools.length > 0
+      ? { label: 'Tools', value: project.tools.join(', ') }
+      : { label: 'Status', value: 'In progress' },
   ]
 
   return (
@@ -68,14 +71,12 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             ))}
           </dl>
 
-          <div className="relative mt-10 aspect-[16/10] overflow-hidden rounded-md bg-muted">
-            <Image
-              src={project.cover}
-              alt={project.coverAlt}
-              fill
+          <div className="relative mx-auto mt-10 aspect-video max-w-4xl overflow-hidden rounded-md border border-border bg-muted">
+            <ProjectCover
+              project={project}
               priority
-              sizes="(min-width: 1152px) 1104px, 100vw"
-              className="object-cover"
+              sizes="(min-width: 896px) 896px, 100vw"
+              className="object-contain"
             />
           </div>
 
@@ -94,6 +95,57 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
               </p>
             )}
           </div>
+
+          {project.gallery && (
+            <section className="mx-auto mt-20 max-w-5xl">
+              <h2 className="font-serif text-3xl tracking-tight">Drawings &amp; renderings</h2>
+              <div className="mt-8 grid gap-x-8 gap-y-10 sm:grid-cols-2">
+                {project.gallery.map((image) => (
+                  <figure
+                    key={image.src}
+                    className={`flex flex-col gap-3 ${image.wide ? 'sm:col-span-2' : ''}`}
+                  >
+                    <a
+                      href={image.src}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`group relative block overflow-hidden rounded-md border border-border bg-muted ${image.wide ? 'aspect-[8/7]' : 'aspect-[4/3]'}`}
+                    >
+                      <Image
+                        src={image.src}
+                        alt={image.alt}
+                        fill
+                        sizes={
+                          image.wide
+                            ? '(min-width: 1024px) 1024px, 100vw'
+                            : '(min-width: 1024px) 490px, (min-width: 640px) 50vw, 100vw'
+                        }
+                        className="object-contain p-3 transition-transform duration-300 group-hover:scale-[1.02]"
+                      />
+                      <span className="sr-only">Open full-size image</span>
+                    </a>
+                    <figcaption className="text-pretty text-sm leading-relaxed text-muted-foreground">
+                      {image.caption}
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {project.boardPdf && (
+            <div className="mx-auto mt-20 flex max-w-2xl flex-col">
+              <a
+                href={project.boardPdf}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 self-start border-b border-foreground pb-1 text-sm transition-colors hover:border-brand hover:text-brand"
+              >
+                View full presentation board (PDF)
+                <ArrowRight className="size-4" aria-hidden="true" />
+              </a>
+            </div>
+          )}
         </article>
 
         {next && next.slug !== project.slug && (
