@@ -28,19 +28,19 @@ export const profile = {
   tools: ['AutoCAD', 'Revit', 'SketchUp', 'Enscape', 'Adobe InDesign', 'Photoshop'],
   experience: [
     {
-      title: 'Design Intern',
-      org: 'Local interior design studio',
-      period: 'Summer 2025',
+      title: 'Server, Manager & Bartender',
+      org: 'Latitude Seafood Co., Midlothian',
+      period: 'Summer & Winter 2026',
     },
     {
-      title: 'Student Member',
-      org: 'ASID & IIDA Student Chapters',
-      period: '2024 — Present',
+      title: 'Server & Manager',
+      org: 'Latitude Seafood Co., Midlothian',
+      period: 'Summer & Winter Breaks 2024 — 2025',
     },
     {
-      title: 'Studio Assistant',
-      org: 'Radford University Interior Design',
-      period: 'Fall 2025',
+      title: 'Server',
+      org: 'Latitude Seafood Co., Midlothian',
+      period: 'Feb 2023 — Aug 2026',
     },
   ],
 }

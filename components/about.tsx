@@ -61,7 +61,7 @@ export function About() {
             <ul className="mt-4 divide-y divide-border border-y border-border">
               {profile.experience.map((item) => (
                 <li
-                  key={item.title}
+                  key={`${item.title}-${item.period}`}
                   className="flex flex-col gap-1 py-4 text-sm sm:flex-row sm:items-center sm:justify-between"
                 >
                   <span>
