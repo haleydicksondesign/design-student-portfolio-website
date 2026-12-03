@@ -94,6 +94,59 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
               </p>
             )}
           </div>
+
+          {project.gallery && (
+            <div className="mt-20 flex flex-col gap-14">
+              {project.gallery.map((image) => (
+                <figure key={image.src} className="flex flex-col gap-3">
+                  <div className="overflow-hidden rounded-md border border-border bg-muted">
+                    <Image
+                      src={image.src}
+                      alt={image.alt}
+                      width={image.width}
+                      height={image.height}
+                      sizes="(min-width: 1152px) 1104px, 100vw"
+                      className="h-auto w-full"
+                    />
+                  </div>
+                  <figcaption className="text-sm text-muted-foreground">{image.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+          )}
+
+          {(project.materials || project.boardPdf) && (
+            <div className="mx-auto mt-20 flex max-w-2xl flex-col gap-10">
+              {project.materials && (
+                <section>
+                  <h2 className="font-serif text-3xl tracking-tight">Material selections</h2>
+                  <div className="mt-6 grid gap-8 sm:grid-cols-2">
+                    {project.materials.map((group) => (
+                      <div key={group.room}>
+                        <h3 className="text-xs uppercase tracking-widest text-brand">{group.room}</h3>
+                        <ul className="mt-3 flex flex-col gap-2 text-sm leading-relaxed">
+                          {group.items.map((item) => (
+                            <li key={item}>{item}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                </section>
+              )}
+              {project.boardPdf && (
+                <a
+                  href={project.boardPdf}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 self-start border-b border-foreground pb-1 text-sm transition-colors hover:border-brand hover:text-brand"
+                >
+                  View full presentation board (PDF)
+                  <ArrowRight className="size-4" aria-hidden="true" />
+                </a>
+              )}
+            </div>
+          )}
         </article>
 
         {next && next.slug !== project.slug && (
