@@ -11,7 +11,7 @@ export const profile = {
   resumeUrl: '/haley-dickson-resume.pdf',
   links: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/haley-dickson-58b938428/' },
-    { label: 'Instagram', href: 'https://www.instagram.com' },
+    { label: 'Instagram', href: 'https://www.instagram.com/haleydickson.design/' },
   ],
   about: [
     "I'm a third-year interior design student at Radford University who loves shaping spaces that feel calm, functional, and personal — from small residential renovations to hospitality and workplace concepts.",
