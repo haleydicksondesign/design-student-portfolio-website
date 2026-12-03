@@ -8,11 +8,11 @@ export function About() {
         <div className="md:col-span-5">
           <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-muted">
             <Image
-              src="/portrait.png"
-              alt={`Portrait of ${profile.name}`}
+              src="/haley-dickson.jpg"
+              alt={`Portrait of ${profile.name} smiling outdoors in a striped sweater`}
               fill
               sizes="(min-width: 768px) 40vw, 100vw"
-              className="object-cover"
+              className="object-cover object-[50%_35%]"
             />
           </div>
         </div>
