@@ -27,20 +27,10 @@ export const profile = {
   ],
   tools: ['AutoCAD', 'Revit', 'SketchUp', 'Enscape', 'Adobe InDesign', 'Photoshop'],
   experience: [
-    {
-      title: 'Server, Manager & Bartender',
-      org: 'Latitude Seafood Co., Midlothian',
-      period: 'Summer & Winter 2026',
-    },
-    {
-      title: 'Server & Manager',
-      org: 'Latitude Seafood Co., Midlothian',
-      period: 'Summer & Winter Breaks 2024 — 2025',
-    },
-    {
-      title: 'Server',
-      org: 'Latitude Seafood Co., Midlothian',
-      period: 'Feb 2023 — Aug 2026',
-    },
+  {
+  title: 'Server, Manager & Bartender',
+  org: 'Latitude Seafood Co., Midlothian',
+  period: '2023 — 2026',
+  },
   ],
 }
