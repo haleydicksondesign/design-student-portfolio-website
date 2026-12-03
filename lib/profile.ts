@@ -7,10 +7,10 @@ export const profile = {
   availability: 'Available for Summer 2027 internships and entry-level roles starting 2028',
   tagline:
     'Interior design student focused on residential, hospitality, and workplace interiors. Looking for an internship and entry-level role at a firm that cares about thoughtful, human-centered spaces.',
-  email: 'hello@haleydickson.design',
+  email: 'HaleyDickson.Design@Gmail.com',
   resumeUrl: '#',
   links: [
-    { label: 'LinkedIn', href: 'https://www.linkedin.com' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/haley-dickson-58b938428/' },
     { label: 'Behance', href: 'https://www.behance.net' },
     { label: 'Instagram', href: 'https://www.instagram.com' },
   ],
