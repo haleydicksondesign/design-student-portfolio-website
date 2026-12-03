@@ -11,7 +11,6 @@ export const profile = {
   resumeUrl: '/haley-dickson-resume.pdf',
   links: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/haley-dickson-58b938428/' },
-    { label: 'Behance', href: 'https://www.behance.net' },
     { label: 'Instagram', href: 'https://www.instagram.com' },
   ],
   about: [
