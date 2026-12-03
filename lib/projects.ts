@@ -17,6 +17,33 @@ export type Project = {
 // and put its cover image in /public/projects.
 export const projects: Project[] = [
   {
+    slug: 'sandstone-shores',
+    title: 'Sandstone Shores',
+    category: 'Residential Interiors',
+    year: '2026',
+    role: 'Interior designer',
+    duration: 'Fall 2026',
+    tools: ['Revit', 'Canva'],
+    summary:
+      'A coastal-themed vacation rental near Nags Head, North Carolina, designed to feel relaxed, bright, and connected to the Outer Banks shoreline.',
+    cover: '/projects/sandstone-shores.png',
+    coverAlt: 'Rendering of a bright coastal living room with linen seating, natural wood, and ocean views',
+    sections: [
+      {
+        heading: 'The brief',
+        body: 'Design the interior of a vacation rental by Nags Head, North Carolina — a space guests would remember, that captures the feeling of the Outer Banks coast.',
+      },
+      {
+        heading: 'Design approach',
+        body: 'I built the concept around a coastal theme drawn from the surrounding beach: sandy neutrals, soft ocean tones, and natural textures. I modeled the space in Revit and assembled mood boards and presentation boards in Canva.',
+      },
+      {
+        heading: 'Result',
+        body: 'A cohesive coastal interior documented with Revit drawings and renderings, presented alongside material and finish boards.',
+      },
+    ],
+  },
+  {
     slug: 'tidewater-coffee',
     title: 'Tidewater Coffee',
     category: 'Brand Identity',
