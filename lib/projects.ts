@@ -7,8 +7,9 @@ export type Project = {
   duration: string
   tools: string[]
   summary: string
-  cover: string
-  coverAlt: string
+  inProgress?: boolean
+  cover?: string
+  coverAlt?: string
   sections: { heading: string; body: string }[]
   outcome?: string
   gallery?: { src: string; alt: string; caption: string; width: number; height: number }[]
@@ -225,6 +226,24 @@ export const projects: Project[] = [
         caption: 'Line-work views from the model',
         width: 2445,
         height: 777,
+      },
+    ],
+  },
+  {
+    slug: 'church-to-home',
+    title: 'Church to Home Renovation',
+    category: 'Residential Interiors',
+    year: '2026',
+    role: 'Interior designer',
+    duration: 'Fall semester',
+    tools: [],
+    inProgress: true,
+    summary:
+      'An adaptive reuse project converting a church into a private home. This project is currently in progress, and drawings and renderings will be added once it is complete.',
+    sections: [
+      {
+        heading: 'The brief',
+        body: 'Renovate an existing church building into a livable home, adapting the original structure for everyday residential use.',
       },
     ],
   },

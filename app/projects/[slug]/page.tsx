@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation'
 import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
+import { ProjectCover } from '@/components/project-cover'
 import { getProject, projects } from '@/lib/projects'
 
 export function generateStaticParams() {
@@ -34,7 +35,9 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
     { label: 'Category', value: project.category },
     { label: 'Role', value: project.role },
     { label: 'Timeline', value: `${project.duration}, ${project.year}` },
-    { label: 'Tools', value: project.tools.join(', ') },
+    project.tools.length > 0
+      ? { label: 'Tools', value: project.tools.join(', ') }
+      : { label: 'Status', value: 'In progress' },
   ]
 
   return (
@@ -69,10 +72,8 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           </dl>
 
           <div className="relative mt-10 aspect-[16/10] overflow-hidden rounded-md bg-muted">
-            <Image
-              src={project.cover}
-              alt={project.coverAlt}
-              fill
+            <ProjectCover
+              project={project}
               priority
               sizes="(min-width: 1152px) 1104px, 100vw"
               className="object-cover"
