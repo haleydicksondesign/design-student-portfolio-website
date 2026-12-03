@@ -92,6 +92,57 @@ export const projects: Project[] = [
     boardPdf: '/projects/sandstone-shores-board.pdf',
   },
   {
+    slug: 'interior-match-challenge',
+    title: 'Interior Match Challenge',
+    category: 'Residential Interiors',
+    year: '2026',
+    role: 'Interior designer',
+    duration: 'Spring semester',
+    tools: ['SketchUp'],
+    summary:
+      'A 3D modeling exercise recreating a professor-selected living room image in SketchUp, matching its layout, furniture, lighting, and materials as closely as possible.',
+    cover: '/projects/interior-match-sheet.jpg',
+    coverAlt:
+      'Side-by-side comparison of a SketchUp-rendered living room and the reference image, with line drawings of both views below',
+    sections: [
+      {
+        heading: 'The brief',
+        body: 'Choose one of the interior images selected by the professor and recreate it as accurately as possible as a 3D model in SketchUp.',
+      },
+      {
+        heading: 'Design approach',
+        body: 'I studied the reference for proportion and composition, then modeled the sectional, low wood coffee table, pendant lights, recessed ceiling lights, and floor-to-ceiling glazing that frames the greenery. I matched the warm wood tones, neutral upholstery, and burnt-orange accent pillows, and set up lighting to echo the soft afternoon glow.',
+      },
+      {
+        heading: 'Result',
+        body: 'A finished rendering presented next to the original, with line-work views of both to show how closely the model follows the reference’s geometry.',
+      },
+    ],
+    gallery: [
+      {
+        src: '/projects/interior-match-render.jpg',
+        alt: 'SketchUp rendering of a living room with a neutral sectional, orange pillows, a low oak coffee table, and pendant lights beside glazing that opens to greenery',
+        caption: 'My SketchUp recreation',
+        width: 1384,
+        height: 1674,
+      },
+      {
+        src: '/projects/interior-match-reference.jpg',
+        alt: 'Reference image of a living room with amber glass pendants, a linear fireplace, a neutral sectional with orange pillows, and floor-to-ceiling windows',
+        caption: 'Reference image',
+        width: 1106,
+        height: 1662,
+      },
+      {
+        src: '/projects/interior-match-linework.jpg',
+        alt: 'Black and white line drawings of the modeled living room from two viewpoints',
+        caption: 'Line-work views from the model',
+        width: 2445,
+        height: 777,
+      },
+    ],
+  },
+  {
     slug: 'tidewater-coffee',
     title: 'Tidewater Coffee',
     category: 'Brand Identity',
