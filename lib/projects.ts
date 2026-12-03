@@ -236,14 +236,18 @@ export const projects: Project[] = [
     year: '2026',
     role: 'Interior designer',
     duration: 'Fall semester',
-    tools: [],
+    tools: ['Revit', 'Enscape'],
     inProgress: true,
     summary:
-      'An adaptive reuse project converting a church into a private home. This project is currently in progress, and drawings and renderings will be added once it is complete.',
+      'An adaptive reuse project converting a church into a private home designed for aging in place. This project is currently in progress, and drawings and renderings will be added once it is complete.',
     sections: [
       {
         heading: 'The brief',
         body: 'Renovate an existing church building into a livable home, adapting the original structure for everyday residential use.',
+      },
+      {
+        heading: 'Aging in place',
+        body: 'A core goal of the design is letting the residents stay in the home safely and comfortably as their needs change over time. The renovation plans for accessible circulation, clearances, and everyday spaces that keep working for them through every stage of life.',
       },
     ],
   },
