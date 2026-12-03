@@ -8,7 +8,7 @@ export const profile = {
   tagline:
     'Interior design student focused on residential, hospitality, and workplace interiors. Looking for an internship and entry-level role at a firm that cares about thoughtful, human-centered spaces.',
   email: 'HaleyDickson.Design@Gmail.com',
-  resumeUrl: '#',
+  resumeUrl: '/haley-dickson-resume.pdf',
   links: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/haley-dickson-58b938428/' },
     { label: 'Behance', href: 'https://www.behance.net' },

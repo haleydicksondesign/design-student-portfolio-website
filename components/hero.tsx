@@ -28,6 +28,7 @@ export function Hero() {
         </Link>
         <a
           href={profile.resumeUrl}
+          download="Haley-Dickson-Resume.pdf"
           className="inline-flex items-center gap-2 rounded-md border border-border px-5 py-3 text-sm font-medium transition-colors hover:bg-secondary"
         >
           Download résumé
