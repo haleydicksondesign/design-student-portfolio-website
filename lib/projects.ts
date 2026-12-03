@@ -13,7 +13,6 @@ export type Project = {
   sections: { heading: string; body: string }[]
   outcome?: string
   gallery?: { src: string; alt: string; caption: string; width: number; height: number }[]
-  materials?: { room: string; items: string[] }[]
   boardPdf?: string
 }
 
@@ -52,13 +51,13 @@ export const projects: Project[] = [
         src: '/projects/vet-clinic-plan.jpg',
         alt: 'Color-coded main floor plan with surgery, radiology, dog and cat wards, isolation, treatment, lab and pharmacy, three exam rooms, restroom, and a curved reception and waiting area',
         caption: 'Main floor plan, color-coded by patient, staff, and storage zones',
-        width: 1211,
-        height: 2170,
+        width: 1474,
+        height: 2280,
       },
       {
         src: '/projects/vet-clinic-upper-plan.jpg',
         alt: 'Upper floor plan with doctors and assistants offices, staff kitchen, staff lounge, staff bathroom, and a curved edge overlooking reception',
-        caption: 'Staff mezzanine overlooking reception',
+        caption: 'Upper floor plan: staff offices, kitchen, and lounge',
         width: 1200,
         height: 1287,
       },
@@ -68,13 +67,6 @@ export const projects: Project[] = [
         caption: 'Waiting area',
         width: 1575,
         height: 882,
-      },
-      {
-        src: '/projects/vet-clinic-mezzanine.jpg',
-        alt: 'Rendering from the mezzanine looking down over a curved glass railing toward reception, with a staff lounge and city views',
-        caption: 'View from the staff mezzanine',
-        width: 1489,
-        height: 1478,
       },
       {
         src: '/projects/vet-clinic-board.jpg',
@@ -89,19 +81,6 @@ export const projects: Project[] = [
         caption: 'Floor plan board, 11 x 17',
         width: 2550,
         height: 1650,
-      },
-    ],
-    materials: [
-      {
-        room: 'Furniture',
-        items: [
-          'Steelcase Lounge System, Season by Viccarbe',
-          'Steelcase Campfire Personal Table, walnut finish',
-        ],
-      },
-      {
-        room: 'Lighting',
-        items: ['Ozarke Loraine Modern Chandelier', 'Lamps Plus Wide Modern Gold Mini Pendant'],
       },
     ],
     boardPdf: '/projects/vet-clinic-board.pdf',
@@ -154,26 +133,6 @@ export const projects: Project[] = [
         caption: 'Kitchen materials and finishes',
         width: 1723,
         height: 962,
-      },
-    ],
-    materials: [
-      {
-        room: 'Living room',
-        items: [
-          'Beige rope drum chandelier',
-          'COREtec Springfield Oak vinyl flooring',
-          'Esser solid blue rug',
-          'Blue chenille couch',
-        ],
-      },
-      {
-        room: 'Kitchen',
-        items: [
-          'Tilebar Bronx Sand porcelain tile',
-          'Amerock champagne brass hardware',
-          'Kitchen Cabinet Kings Petit Oak cabinets',
-          'Tilebar River Blue porcelain tile',
-        ],
       },
     ],
     boardPdf: '/projects/sandstone-shores-board.pdf',

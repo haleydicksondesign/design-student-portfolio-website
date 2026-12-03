@@ -126,36 +126,17 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             </section>
           )}
 
-          {(project.materials || project.boardPdf) && (
-            <div className="mx-auto mt-20 flex max-w-2xl flex-col gap-10">
-              {project.materials && (
-                <section>
-                  <h2 className="font-serif text-3xl tracking-tight">Material selections</h2>
-                  <div className="mt-6 grid gap-8 sm:grid-cols-2">
-                    {project.materials.map((group) => (
-                      <div key={group.room}>
-                        <h3 className="text-xs uppercase tracking-widest text-brand">{group.room}</h3>
-                        <ul className="mt-3 flex flex-col gap-2 text-sm leading-relaxed">
-                          {group.items.map((item) => (
-                            <li key={item}>{item}</li>
-                          ))}
-                        </ul>
-                      </div>
-                    ))}
-                  </div>
-                </section>
-              )}
-              {project.boardPdf && (
-                <a
-                  href={project.boardPdf}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 self-start border-b border-foreground pb-1 text-sm transition-colors hover:border-brand hover:text-brand"
-                >
-                  View full presentation board (PDF)
-                  <ArrowRight className="size-4" aria-hidden="true" />
-                </a>
-              )}
+          {project.boardPdf && (
+            <div className="mx-auto mt-20 flex max-w-2xl flex-col">
+              <a
+                href={project.boardPdf}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 self-start border-b border-foreground pb-1 text-sm transition-colors hover:border-brand hover:text-brand"
+              >
+                View full presentation board (PDF)
+                <ArrowRight className="size-4" aria-hidden="true" />
+              </a>
             </div>
           )}
         </article>
